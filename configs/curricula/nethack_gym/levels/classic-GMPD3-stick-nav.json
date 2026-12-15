@@ -43,6 +43,7 @@
       "instructions": {
         "title": "Native NetHack 3.6.0",
         "controls_to_dismiss": [
+          "CONTROLLER_BUTTON_A",
           "Z"
         ],
         "text": [
@@ -52,9 +53,12 @@
           "X: commands; press again for keyboard",
           "Y: inventory",
           "",
+          "![controls](images/controls/nethack_gym/nethack-GMPD3-stick-nav.png)",
+          "",
+          "Choose your character and explore a dungeon filled with monsters, treasure, and challenges.",
           "Enter your name using the on-screen keyboard.",
-          "NetHack provides character selection and the full adventure.",
-          "Menus pause the dungeon; arrows scroll long documents."
+          "Menus pause the dungeon; arrows scroll long documents.",
+          "Deaths restart you from the beginning; you do not keep your inventory."
         ]
       }
     }
