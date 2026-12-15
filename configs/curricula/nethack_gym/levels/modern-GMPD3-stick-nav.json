@@ -12,7 +12,15 @@
         "Z": 4,
         "X": 5,
         "C": 6,
-        "V": 7
+        "V": 7,
+        "CONTROLLER_AXIS_LEFTY_UP": 0,
+        "CONTROLLER_AXIS_LEFTX_RIGHT": 1,
+        "CONTROLLER_AXIS_LEFTY_DOWN": 2,
+        "CONTROLLER_AXIS_LEFTX_LEFT": 3,
+        "CONTROLLER_BUTTON_A": 4,
+        "CONTROLLER_BUTTON_B": 5,
+        "CONTROLLER_BUTTON_X": 6,
+        "CONTROLLER_BUTTON_Y": 7
       },
       "env_kwargs": {
         "game_mode": "modern",
@@ -35,7 +43,7 @@
       "instructions": {
         "title": "NetHack: Modern-style revival",
         "controls_to_dismiss": [
-          "Z"
+          "CONTROLLER_BUTTON_A"
         ],
         "text": [
           "Stick: move / select",

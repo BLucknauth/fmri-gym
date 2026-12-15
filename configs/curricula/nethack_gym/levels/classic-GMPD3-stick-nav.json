@@ -43,8 +43,7 @@
       "instructions": {
         "title": "Native NetHack 3.6.0",
         "controls_to_dismiss": [
-          "CONTROLLER_BUTTON_A",
-          "Z"
+          "CONTROLLER_BUTTON_A"
         ],
         "text": [
           "Stick: move / select",
